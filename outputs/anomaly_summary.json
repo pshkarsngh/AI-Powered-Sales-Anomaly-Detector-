@@ -1,0 +1,38 @@
+{
+  "dataset": "SparkMart Superstore monthly sales",
+  "period": "2023-01-31 to 2024-12-31",
+  "n_months": 24,
+  "overall_mean_lakh": 71.91,
+  "overall_std_lakh": 39.85,
+  "robust_median_lakh": 64.1,
+  "robust_mad_lakh": 8.07,
+  "z_threshold": 2.0,
+  "n_anomalies": 2,
+  "n_real_spikes": 1,
+  "n_data_errors": 1,
+  "total_impact_lakh": 35.51,
+  "anomalies": [
+    {
+      "month": "2023-11-30 00:00:00",
+      "sales_lakh": 91.4,
+      "z_global": 0.49,
+      "z_mad": 3.38,
+      "z_roll": 14.18,
+      "expected_lakh": 55.89,
+      "impact_lakh": 35.51,
+      "impact_rs": 3551333.0,
+      "classification": "REAL SPIKE"
+    },
+    {
+      "month": "2024-08-31 00:00:00",
+      "sales_lakh": 254.6,
+      "z_global": 4.58,
+      "z_mad": 23.6,
+      "z_roll": 111.28,
+      "expected_lakh": 68.34,
+      "impact_lakh": 186.26,
+      "impact_rs": 18626000.0,
+      "classification": "DATA-ENTRY ERROR"
+    }
+  ]
+}
